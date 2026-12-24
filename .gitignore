@@ -1,0 +1,99 @@
+# Rust / Cargo
+target/
+**/target/
+Cargo.lock
+**/*.rs.bk
+
+# WASM artifacts
+**/*.wasm
+.soroban/
+
+# Node / JS
+**/node_modules/
+pnpm-lock.yaml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables (.env.example files stay tracked)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+node_modules/
+
+# Playwright reports
+**/playwright-report/
+**/playwright-a11y-report/
+**/test-results/
+*/node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*/dist/
+*/build/
+*/.next/
+*/out/
+target/
+*/target/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Rust
+Cargo.lock
+**/target/
+**/*.rs.bk
+
+# Pin contract dependency versions for reproducible builds (see
+# https://github.com/EarnQuestOne/stellar_Earn/pull/1961 — a fresh
+# dependency resolution can otherwise pick an internally-inconsistent
+# soroban-env-host build).
+!contracts/earn-quest/Cargo.lock
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Generated lint / tooling output (see #1916)
+lint-output*.txt
+output.txt
+
+# Database
+*.sqlite
+*.db
+
+
+PR_BODY.md
+CLAUDE.md
